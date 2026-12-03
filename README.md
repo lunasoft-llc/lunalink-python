@@ -9,7 +9,7 @@ Raspberry Pi gateways, quick integrations and protocol test tooling.
 pip install lunalink
 ```
 
-Dependencies: `msgpack`, `lz4`. Everything else is the standard library (`asyncio`, `ssl`, `sqlite3`).
+The package is on [PyPI](https://pypi.org/project/lunalink/). Dependencies: `msgpack`, `lz4`. Everything else is the standard library (`asyncio`, `ssl`, `sqlite3`).
 
 ## Quick start
 
