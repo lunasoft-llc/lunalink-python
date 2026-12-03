@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lunalink"
+version = "0.1.0"
+description = "LunaLink node (edge side) for Python: reliable, ordered tag telemetry to a LunaLink master"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["msgpack>=1.0", "lz4>=4.0"]
+keywords = ["lunalink", "scada", "telemetry", "industrial", "iot"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: System :: Networking",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["interop: needs dotnet and the built interop harness"]

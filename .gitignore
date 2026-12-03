@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+*.db
+*.db-wal
+*.db-shm
+interop/Harness/bin/
+interop/Harness/obj/
+.venv/
