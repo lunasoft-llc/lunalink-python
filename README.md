@@ -1,5 +1,9 @@
 # lunalink (Python node)
 
+[![PyPI](https://img.shields.io/pypi/v/lunalink?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/lunalink/)
+[![Python](https://img.shields.io/badge/python-3.9%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://pypi.org/project/lunalink/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-22c55e?style=flat-square)](LICENSE)
+
 A LunaLink **node** for Python 3.9+: it connects to a LunaLink master, publishes tag values with durable,
 ordered, duplicate-free delivery, answers remote writes idempotently and speaks revision 2.0 of the
 [LunaLink protocol](https://github.com/lunasoft-llc/LunaLink/blob/main/docs/PROTOCOL.md). It is meant for
